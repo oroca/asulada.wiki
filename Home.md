@@ -12,7 +12,7 @@ sudo make install
 ## asulada용 DXL 모터 제어 노드 빌드
 ```sh
 cs
-https://github.com/oroca/asulada.git
+git clone https://github.com/oroca/asulada.git
 cm
 ```
 
