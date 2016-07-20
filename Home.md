@@ -18,6 +18,7 @@ cm
 
 ## asulada용 DXL 모터 제어 노드 실행
 ```sh
+sudo chmod a+rw /dev/ttyUSB0
 rosrun dynamixel_position_controller dynamixel_position_controller_node 
 ```
 
