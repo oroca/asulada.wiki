@@ -21,7 +21,7 @@ cm
 rosrun dynamixel_position_controller dynamixel_position_controller_node 
 ```
 
-## asulada용 DXL 모터 제어 노드 빌드
+## 토픽 날려보기
 ```sh
 rostopic pub /asulada_goal_position std_msgs/Int32 "data: 2046" --once
 ```
